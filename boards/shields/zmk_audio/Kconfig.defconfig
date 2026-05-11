@@ -1,0 +1,6 @@
+if SHIELD_ZMK_AUDIO
+
+config ZMK_KEYBOARD_NAME
+    default "zmk_audio"
+
+endif # SHIELD_ZMK_AUDIO
